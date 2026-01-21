@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <ListPreference
+        app:key="pref_idioma_app"
+        app:title="@string/pref_idioma_titulo"
+        app:entries="@array/pref_idioma_entries"
+        app:entryValues="@array/pref_idioma_values"
+        app:defaultValue="system"
+        app:useSimpleSummaryProvider="true" />
+
+    <ListPreference
+        app:key="pref_tema_app"
+        app:title="@string/pref_tema_titulo"
+        app:entries="@array/pref_tema_entries"
+        app:entryValues="@array/pref_tema_values"
+        app:defaultValue="system"
+        app:useSimpleSummaryProvider="true" />
+
+    <ListPreference
+        app:key="pref_mapa_zoom"
+        app:title="@string/pref_mapa_zoom_titulo"
+        app:entries="@array/pref_mapa_zoom_entries"
+        app:entryValues="@array/pref_mapa_zoom_values"
+        app:defaultValue="14"
+        app:useSimpleSummaryProvider="true" />
+
+</PreferenceScreen>

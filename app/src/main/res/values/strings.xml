@@ -1,0 +1,107 @@
+<resources>
+    <string name="app_name">FanCollectorMobile</string>
+    <string name="titulo_app">FanCollector</string>
+
+    <string name="crear_coleccion">Crear colección</string>
+    <string name="guardar">Guardar</string>
+    <string name="guardar_cambios">Guardar cambios</string>
+    <string name="actualizar">Actualizar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="anadir_item">Añadir item</string>
+
+    <string name="hint_nombre">Nombre</string>
+    <string name="hint_descripcion">Descripción</string>
+    <string name="hint_categoria">Categoría</string>
+    <string name="coleccion_publica">Colección pública</string>
+
+    <string name="hint_imagen_url">Imagen URL (opcional)</string>
+    <string name="hint_anio">Año lanzamiento (ej: 2020)</string>
+    <string name="guardar_item">Guardar item</string>
+    <string name="editar_item">Editar item</string>
+    <string name="eliminar_item">Eliminar item</string>
+
+    <string name="perfil">Perfil</string>
+
+    <string name="confirmar_edicion">Confirmar edición</string>
+    <string name="confirmar_cambios">¿Seguro que quieres guardar los cambios?</string>
+    <string name="eliminar_coleccion">Eliminar colección</string>
+    <string name="confirmar_eliminar_coleccion">¿Seguro que quieres eliminar esta colección?</string>
+    <string name="confirmar_eliminar_item">¿Seguro que quieres eliminar este item?</string>
+
+    <string name="si">Sí</string>
+    <string name="no">No</string>
+
+    <string name="coleccion_eliminada">Colección eliminada</string>
+    <string name="coleccion_actualizada">Colección actualizada</string>
+    <string name="item_creado">Item creado</string>
+    <string name="item_actualizado">Item actualizado</string>
+    <string name="item_eliminado">Item eliminado</string>
+
+    <string name="menu_perfil">Perfil</string>
+    <string name="menu_mis_colecciones">Mis colecciones</string>
+    <string name="menu_favoritas">Colecciones favoritas</string>
+    <string name="menu_favorita_add">Marcar como favorita</string>
+    <string name="menu_favorita_remove">Quitar de favoritos</string>
+    <string name="menu_preferencias">Preferencias</string>
+
+    <string name="guardar_ubicacion">Guardar mi ubicación</string>
+    <string name="confirmar_guardar_ubicacion">¿Deseas guardar esta ubicación?</string>
+    <string name="ubicacion_guardada">Ubicación guardada</string>
+
+    <string name="cambiar_foto_perfil">Cambiar foto de perfil</string>
+
+    <string-array name="tipos_item">
+        <item>Figura</item>
+        <item>Carta</item>
+        <item>Photocard</item>
+        <item>Merch</item>
+        <item>Juego</item>
+    </string-array>
+
+    <string-array name="rareza_item">
+        <item>COMUN</item>
+        <item>RARO</item>
+        <item>EPICO</item>
+        <item>LEGENDARIO</item>
+    </string-array>
+
+    <string-array name="pref_mapa_zoom_entries">
+        <item>Bajo (12)</item>
+        <item>Medio (14)</item>
+        <item>Alto (16)</item>
+    </string-array>
+
+    <string-array name="pref_mapa_zoom_values">
+        <item>12</item>
+        <item>14</item>
+        <item>16</item>
+    </string-array>
+
+    <string-array name="pref_idioma_entries">
+        <item>Sistema</item>
+        <item>Español</item>
+        <item>Inglés</item>
+    </string-array>
+
+    <string-array name="pref_idioma_values">
+        <item>system</item>
+        <item>es</item>
+        <item>en</item>
+    </string-array>
+
+    <string-array name="pref_tema_entries">
+        <item>Sistema</item>
+        <item>Claro</item>
+        <item>Oscuro</item>
+    </string-array>
+
+    <string-array name="pref_tema_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string name="pref_idioma_titulo">Idioma de la app</string>
+    <string name="pref_tema_titulo">Tema de la app</string>
+    <string name="pref_mapa_zoom_titulo">Zoom inicial del mapa</string>
+</resources>

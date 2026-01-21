@@ -1,0 +1,92 @@
+<resources>
+    <string name="app_name">FanCollectorMobile</string>
+    <string name="titulo_app">FanCollector</string>
+
+    <string name="crear_coleccion">Create collection</string>
+    <string name="guardar">Save</string>
+    <string name="guardar_cambios">Save changes</string>
+    <string name="actualizar">Update</string>
+    <string name="eliminar">Delete</string>
+    <string name="anadir_item">Add item</string>
+
+    <string name="hint_nombre">Name</string>
+    <string name="hint_descripcion">Description</string>
+    <string name="hint_categoria">Category</string>
+    <string name="coleccion_publica">Public collection</string>
+
+    <string name="hint_imagen_url">Image URL (optional)</string>
+    <string name="hint_anio">Release year (e.g. 2020)</string>
+    <string name="guardar_item">Save item</string>
+    <string name="editar_item">Edit item</string>
+    <string name="eliminar_item">Delete item</string>
+
+    <string name="perfil">Profile</string>
+
+    <string name="confirmar_edicion">Confirm edit</string>
+    <string name="confirmar_cambios">Are you sure you want to save changes?</string>
+    <string name="eliminar_coleccion">Delete collection</string>
+    <string name="confirmar_eliminar_coleccion">Are you sure you want to delete this collection?</string>
+    <string name="confirmar_eliminar_item">Are you sure you want to delete this item?</string>
+
+    <string name="si">Yes</string>
+    <string name="no">No</string>
+
+    <string name="coleccion_eliminada">Collection deleted</string>
+    <string name="coleccion_actualizada">Collection updated</string>
+    <string name="item_creado">Item created</string>
+    <string name="item_actualizado">Item updated</string>
+    <string name="item_eliminado">Item deleted</string>
+
+    <string name="menu_perfil">Profile</string>
+    <string name="menu_mis_colecciones">My collections</string>
+    <string name="menu_favoritas">Favorite collections</string>
+    <string name="menu_favorita_add">Add to favorites</string>
+    <string name="menu_favorita_remove">Remove from favorites</string>
+    <string name="menu_preferencias">Preferences</string>
+
+    <string name="guardar_ubicacion">Save my location</string>
+    <string name="confirmar_guardar_ubicacion">Do you want to save this location?</string>
+    <string name="ubicacion_guardada">Location saved</string>
+
+    <string name="cambiar_foto_perfil">Change profile picture</string>
+
+    <string-array name="pref_mapa_zoom_entries">
+        <item>Low (12)</item>
+        <item>Medium (14)</item>
+        <item>High (16)</item>
+    </string-array>
+
+    <string-array name="pref_mapa_zoom_values">
+        <item>12</item>
+        <item>14</item>
+        <item>16</item>
+    </string-array>
+
+    <string-array name="pref_idioma_entries">
+        <item>System</item>
+        <item>Spanish</item>
+        <item>English</item>
+    </string-array>
+
+    <string-array name="pref_idioma_values">
+        <item>system</item>
+        <item>es</item>
+        <item>en</item>
+    </string-array>
+
+    <string-array name="pref_tema_entries">
+        <item>System</item>
+        <item>Light</item>
+        <item>Dark</item>
+    </string-array>
+
+    <string-array name="pref_tema_values">
+        <item>system</item>
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string name="pref_idioma_titulo">App language</string>
+    <string name="pref_tema_titulo">App theme</string>
+    <string name="pref_mapa_zoom_titulo">Initial map zoom</string>
+</resources>

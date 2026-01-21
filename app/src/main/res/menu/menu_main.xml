@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menu_perfil"
+        android:title="@string/menu_perfil" />
+
+    <item
+        android:id="@+id/menu_mis_colecciones"
+        android:title="@string/menu_mis_colecciones" />
+
+    <item
+        android:id="@+id/menu_favoritas"
+        android:title="@string/menu_favoritas" />
+
+    <item
+        android:id="@+id/menu_preferencias"
+        android:title="@string/menu_preferencias" />
+
+</menu>
